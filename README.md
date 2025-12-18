@@ -1,2 +1,2 @@
 # High-Cloud-Airlines
-Data Analyst project using MySQL, Power BI, Tableau, and Excel
+Data Analyst project using MySQL, Power BI, and Tableau
